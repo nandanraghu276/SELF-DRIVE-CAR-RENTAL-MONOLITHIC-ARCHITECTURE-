@@ -23,3 +23,4 @@ car-rental-frontend/dist/
 car-rental-backend/src/main/resources/application.properties
 # Backend secrets
 car-rental-backend/src/main/resources/application.properties
+car-rental-backend/src/main/resources/application.properties
