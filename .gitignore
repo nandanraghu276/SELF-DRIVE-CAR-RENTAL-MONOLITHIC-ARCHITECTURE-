@@ -1,0 +1,25 @@
+# IntelliJ IDEA
+.idea/
+
+# VS Code
+.vscode/
+
+# Java Backend
+car-rental-backend/target/
+*.class
+
+# React Frontend
+car-rental-frontend/node_modules/
+car-rental-frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+# Backend secrets
+car-rental-backend/src/main/resources/application.properties
+# Backend secrets
+car-rental-backend/src/main/resources/application.properties
